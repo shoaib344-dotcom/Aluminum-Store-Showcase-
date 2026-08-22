@@ -1,2 +1,3 @@
 # Aluminum-Store-Showcase-
-Aluminum , Glass &amp; Ceiling Store Showcase 
+Modern UI showcase web application built with Loveable.
+https://lucid-facade.lovable.app
